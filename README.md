@@ -4,6 +4,8 @@
 
 [Open in English](https://guruaide.vercel.app/?lang=en) · [Buka dalam Bahasa Indonesia](https://guruaide.vercel.app/?lang=id) · [README Bahasa Indonesia](README.id.md)
 
+**Status, 1 December 2026:** technical release deployed; [remaining Devpost account steps](docs/submission-checklist.md). The 1:48 demo is ready.
+
 ![The supplied white-sweater paperwork-wall reference](assets/paperwork-wall.jpg)
 
 Teacher records, class context, requirements and forms often live apart. Lembar Guru connects them with **Relate by Neo4j**: enter a fact once, reuse it across related documents, trace its source, and see which upstream information is missing. The detective-wall joke reflects the administrative experience we want to simplify.

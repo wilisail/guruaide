@@ -44,4 +44,6 @@ Third-party material is described in THIRD_PARTY_NOTICES.md. Original code is MI
 - Indonesian demo: https://guruaide.vercel.app/?lang=id
 - Code: https://github.com/wilisail/guruaide
 - Store: examples/lembarguru-demo.rl
-- Video: use the completed captioned demo supplied with this release.
+- Captioned demo page: https://guruaide.vercel.app/demo.html
+- Downloadable MP4: https://guruaide.vercel.app/assets/demo/lembarguru-demo-en.mp4
+- If the video field requires an external video provider, upload this MP4 to a supported provider and use its URL.
