@@ -12,10 +12,13 @@ Updated 1 December 2026. The agreed technical release is complete and deployed.
 - 11 passing tests, phone/tablet layout checks and production C-to-D reuse verification.
 
 Production: https://guruaide.vercel.app/
+Production deployment: `dpl_FjUEzrk5atDL1HPR9eMS6KVpq8Eo`, READY; rechecked 1 December 2026.
 Demo: https://guruaide.vercel.app/demo.html
 Implementation commit: `5086e76a345f735c589a2e409cc6a9642c464616`.
 
-The remaining Devpost steps are the required repository topic, video-field entry, entrant/team declarations and final submission. See [the current checklist](submission-checklist.md). The GitHub code connector does not expose repository-settings edits and the browser is signed out; topic editing needs the repository owner.
+The required GitHub topic `relate` is present and was verified on 1 December 2026. This step is complete.
+
+The remaining account steps are reviewing the demo, uploading it to a supported video host and attaching its URL, reviewing the prepared text and entrant/team declarations, and submitting the entry. Video attachment and final submission have not been confirmed in this session. See [the current checklist](submission-checklist.md).
 
 The exact `lembarguru.vercel.app` alias is already in use. The site uses Lembar Guru branding at its existing public URL.
 
