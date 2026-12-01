@@ -1,0 +1,6 @@
+# Third-party notices
+
+- **Relate 1.4.0** — `@relate/relate-wasm`, `@relate/relate` and the platform library are from [relatedb/relate](https://github.com/relatedb/relate), licensed Apache-2.0. Browser files are copied unchanged from the pinned npm package. Retain the package's notices when redistributing its engine.
+- **koffi** — native-client dependency, MIT; see its installed package licence. It is not loaded in the browser.
+- **Government reference pages** — unmodified page contents 16–23 of the official [Perdirjen GTK 7607/B.B1/HK.03/2023 PDF](https://file.data.kemendikdasmen.go.id/sk/1086155-49150-294049-85693999-165504112.pdf). Source retrieved 1 December 2026. Original full-file SHA-256: `39602ecda644f6a273f72816073eb0ea015200cbbaaea753d169d93f7d75ef3a`. The local extract has eight pages; preview images render its first page for each form. These references are not original Lembar Guru code or claims of official endorsement.
+- **Welcome-page visual** — the user-supplied white-sweater paperwork-wall reference, preserved without pixel edits as `assets/paperwork-wall.jpg`. Captions are separate HTML/Markdown. This third-party visual is excluded from the MIT licence covering original code; no ownership or blanket sublicence of that image is claimed.

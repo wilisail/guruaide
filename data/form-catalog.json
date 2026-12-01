@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-01",
+  "scope": "Independent preparation worksheets mapped to official reference forms. Completeness checks do not certify an official assessment or allowance eligibility.",
+  "sources": [
+    {
+      "id": "ANNEX2023",
+      "title": "Perdirjen GTK 7607/B.B1/HK.03/2023 — teacher observation forms A–D",
+      "date": "2023-12-15",
+      "checkedAt": "2026-12-01",
+      "url": "https://file.data.kemendikdasmen.go.id/sk/1086155-49150-294049-85693999-165504112.pdf",
+      "localUrl": "/assets/forms/official-observation-forms-2023.pdf",
+      "originalPages": "16–23",
+      "sourceSha256": "39602ecda644f6a273f72816073eb0ea015200cbbaaea753d169d93f7d75ef3a"
+    },
+    {
+      "id": "PKG2026",
+      "title": "Cara Mengisi Pelaksanaan Praktik Kinerja Untuk Guru",
+      "date": "2026-07-14",
+      "checkedAt": "2026-12-01",
+      "url": "https://pusatinformasi.ult.kemendikdasmen.go.id/hc/id/articles/40450728276889-Cara-Mengisi-Pelaksanaan-Praktik-Kinerja-Untuk-Guru"
+    }
+  ],
+  "facts": [
+    {"key":"teacher","id":"Nama guru (gunakan nama rekaan)","en":"Teacher name (use a fictional name)","group":"context"},
+    {"key":"principal","id":"Nama kepala sekolah (rekaan)","en":"Principal name (fictional)","group":"context"},
+    {"key":"school","id":"Sekolah (rekaan)","en":"School (fictional)","group":"context"},
+    {"key":"period","id":"Periode kinerja","en":"Performance period","group":"context"},
+    {"key":"className","id":"Kelas","en":"Class","group":"context"},
+    {"key":"subject","id":"Mata pelajaran","en":"Subject","group":"context"},
+    {"key":"focus","id":"Fokus / target perilaku","en":"Focus / target behaviour","group":"preparation","type":"textarea"},
+    {"key":"effort","id":"Upaya mempelajari","en":"Preparation / learning effort","group":"preparation","type":"textarea"},
+    {"key":"observationDate","id":"Tanggal observasi","en":"Observation date","group":"preparation","type":"date"},
+    {"key":"observationTime","id":"Waktu observasi","en":"Observation time","group":"preparation"},
+    {"key":"lessonPlan","id":"Perangkat ajar / rencana pembelajaran","en":"Teaching materials / lesson plan","group":"preparation","type":"textarea"},
+    {"key":"observationDone","id":"Observasi telah dilakukan dan catatannya telah dibaca","en":"Observation took place and its notes have been read","group":"observation","type":"checkbox"},
+    {"key":"observationNote","id":"Catatan observasi dari kepala sekolah","en":"Observation notes supplied by the principal","group":"observation","type":"textarea"},
+    {"key":"recommendation","id":"Rekomendasi kepala sekolah","en":"Principal’s recommendation","group":"observation","type":"textarea"},
+    {"key":"challenge","id":"Refleksi / tantangan guru","en":"Teacher reflection / challenge","group":"followup","type":"textarea"},
+    {"key":"followupGoal","id":"Tujuan tindak lanjut","en":"Follow-up goal","group":"followup","type":"textarea"},
+    {"key":"followupAction","id":"Upaya tindak lanjut","en":"Follow-up action","group":"followup","type":"textarea"},
+    {"key":"followupWhen","id":"Kapan tindak lanjut dilakukan","en":"Follow-up timing","group":"followup"},
+    {"key":"support","id":"Kebutuhan dukungan (apa / siapa)","en":"Support needed (what / who)","group":"followup","type":"textarea"},
+    {"key":"followupDone","id":"Tindak lanjut benar-benar telah dilakukan","en":"Follow-up action has actually taken place","group":"reflection","type":"checkbox"},
+    {"key":"activity","id":"Kegiatan yang telah dilakukan","en":"Action actually completed","group":"reflection","type":"textarea"},
+    {"key":"insight","id":"Inspirasi / pelajaran yang diperoleh","en":"Insight / learning","group":"reflection","type":"textarea"},
+    {"key":"progress","id":"Capaian berdasarkan pengamatan","en":"Progress supported by observation","group":"reflection","type":"textarea"},
+    {"key":"barrier","id":"Tantangan selama tindak lanjut","en":"Challenges during follow-up","group":"reflection","type":"textarea"},
+    {"key":"improvement","id":"Upaya peningkatan berikutnya","en":"Next improvement","group":"reflection","type":"textarea"}
+  ],
+  "forms": [
+    {
+      "id":"A","idTitle":"Diskusi Persiapan Observasi Kinerja Guru","enTitle":"Preparation for teacher observation",
+      "idDescription":"Sepakati fokus perilaku, upaya belajar, kelas, jadwal, dan perangkat ajar.",
+      "enDescription":"Agree the focus, learning effort, class, schedule and teaching materials.",
+      "page":16,"localPage":1,"source":"ANNEX2023","dependsOn":[],"role":"teacher",
+      "fields":["teacher","principal","period","className","subject","focus","effort","observationDate","observationTime","lessonPlan"]
+    },
+    {
+      "id":"B","idTitle":"Pelaksanaan Observasi Kinerja Guru","enTitle":"Classroom observation",
+      "idDescription":"Bawa konteks Form A ke catatan observasi dan rekomendasi kepala sekolah.",
+      "enDescription":"Carry Form A context into the principal’s observation notes and recommendations.",
+      "page":18,"localPage":3,"source":"ANNEX2023","dependsOn":["A"],"role":"principal",
+      "fields":["teacher","principal","period","className","subject","focus","observationDate","observationNote","recommendation"]
+    },
+    {
+      "id":"C","idTitle":"Tindak Lanjut Observasi Kinerja Guru","enTitle":"Observation follow-up plan",
+      "idDescription":"Gunakan catatan Form B untuk menyusun refleksi, tujuan, upaya, waktu, dan dukungan.",
+      "enDescription":"Use Form B notes to prepare reflection, a goal, actions, timing and support.",
+      "page":20,"localPage":5,"source":"ANNEX2023","dependsOn":["B"],"role":"teacher",
+      "fields":["teacher","principal","period","challenge","followupGoal","followupAction","followupWhen","support"]
+    },
+    {
+      "id":"D","idTitle":"Refleksi Tindak Lanjut Observasi Kinerja Guru","enTitle":"Reflection on completed follow-up",
+      "idDescription":"Pakai ulang tujuan, upaya, waktu, dan dukungan Form C; tambahkan capaian dan tantangan yang benar-benar terjadi.",
+      "enDescription":"Reuse Form C’s goal, action, timing and support; add observed progress and real challenges.",
+      "page":22,"localPage":7,"source":"ANNEX2023","dependsOn":["C"],"role":"teacher",
+      "fields":["teacher","principal","period","followupGoal","followupAction","followupWhen","support","activity","insight","progress","barrier","improvement"],
+      "carryFrom":{"followupGoal":"C","followupAction":"C","followupWhen":"C","support":"C"}
+    }
+  ]
+}

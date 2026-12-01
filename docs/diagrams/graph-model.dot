@@ -1,0 +1,29 @@
+digraph Model {
+  graph [rankdir=LR,splines=polyline,bgcolor="white",pad="0.35",nodesep="0.8",ranksep="0.9",fontname="Arial",label="LEMBAR GURU  /  RELATE GRAPH MODEL",labelloc=t,fontsize=20];
+  node [shape=box,style="rounded",color="#1f2937",fontcolor="#111827",fontname="Arial",fontsize=13,penwidth=1.2,margin="0.18,0.12"];
+  edge [fontname="Arial",fontsize=10,color="#374151",fontcolor="#374151",arrowsize=0.7];
+  Teacher [label="Teacher\nfictional name"];
+  School [label="School"];
+  Assignment [label="TeachingAssignment\nclass / subject / period"];
+  Case [label="Case\none active context"];
+  Fact [label="Fact\nkey / value / present"];
+  Form [label="FormTemplate\nA / B / C / D"];
+  Field [label="Field\nlocalised label / position"];
+  Requirement [label="Requirement\nkind / version"];
+  Source [label="Source\nofficial URL / date"];
+  {rank=same; Teacher; Form;}
+  {rank=same; School; Assignment; Field; Requirement;}
+  {rank=same; Case; Source;}
+  Teacher -> School [label="WORKS_AT"];
+  Teacher -> Assignment [label="TEACHES"];
+  Assignment -> Case [label="CONTEXT_FOR"];
+  Case -> Fact [label="HAS_FACT"];
+  Form -> Field [label="HAS_FIELD"];
+  Field -> Fact [label="USES_FACT"];
+  Form -> Requirement [label="REQUIRES"];
+  Requirement -> Fact [label="CHECKS"];
+  Form -> Form [label="DEPENDS_ON"];
+  Field -> Field [label="CARRIED_FROM\nD fields from C"];
+  Form -> Source [label="SOURCED_FROM"];
+  Requirement -> Source [label="SOURCED_FROM"];
+}

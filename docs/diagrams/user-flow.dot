@@ -1,0 +1,21 @@
+digraph Flow {
+  graph [rankdir=TB,bgcolor="white",pad="0.35",nodesep="0.7",ranksep="0.6",fontname="Arial",label="LEMBAR GURU  /  USER FLOW",labelloc=t,fontsize=20];
+  node [shape=box,style="rounded",fontname="Arial",fontsize=13,color="#1f2937",fontcolor="#111827",penwidth=1.2,margin="0.2,0.12"];
+  edge [fontname="Arial",fontsize=11,color="#374151",fontcolor="#374151",arrowsize=0.7];
+  Welcome [label="Welcome\nchoose ID / EN"];
+  Source [label="Inspect official reference\nchoose A / B / C / D"];
+  Facts [label="Enter or reuse case facts"];
+  Query [label="Relate query\ntrace rules, dependencies and origins"];
+  Missing [shape=diamond,style="",label="Missing facts?"];
+  Edit [label="See reasons\nedit source facts"];
+  Review [label="Review and edit worksheet"];
+  Download [label="Download / copy / print\nsubmit manually through official channels"];
+  Save [label="Optional: save local graph\nreload or export JSON"];
+  Welcome -> Source -> Facts -> Query -> Missing;
+  Missing -> Edit [label="yes"];
+  Edit -> Facts;
+  Missing -> Review [label="no"];
+  Missing -> Review [style=dashed,label="review an incomplete draft\nwith gaps still marked"];
+  Review -> Download;
+  Review -> Save;
+}

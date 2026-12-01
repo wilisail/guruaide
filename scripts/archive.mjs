@@ -1,7 +1,7 @@
 // Dependency-free ZIP writer (stored entries) for the public MIT source download.
 import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-const excluded=new Set(['dist','node_modules','.git','.vercel','.openai']);
+const excluded=new Set(['dist','node_modules','vendor','.git','.vercel','.openai']);
 export async function sourceZip(root='.') {
  const table=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0;});
  const crc32=data=>{let n=0xffffffff;for(const b of data)n=table[(n^b)&255]^(n>>>8);return (n^0xffffffff)>>>0;};

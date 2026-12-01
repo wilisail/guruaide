@@ -1,6 +1,6 @@
 {
   "name": "guruaide",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -8,7 +8,16 @@
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test tests/*.test.mjs",
-    "check": "node --check app.js && node --check logic.js && npm test && npm run build"
+    "check": "node --check app.js && node --check graph-core.js && node --check relate-worker.js && npm test && npm run build",
+    "predev": "node scripts/vendor-relate.mjs",
+    "demo:store": "node scripts/demo-store.mjs",
+    "demo:inspect": "node scripts/demo-store.mjs --inspect"
   },
-  "engines": {"node": ">=22"}
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@relate/relate": "1.4.0",
+    "@relate/relate-wasm": "1.4.0"
+  }
 }

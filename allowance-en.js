@@ -1,0 +1,58 @@
+// Presentation only: the shared diagnosis and source selection remain in logic.js.
+const pairs=[
+['Perlu melengkapi informasi kendala','More information is needed'],
+['Operator sekolah atau Dinas Pendidikan untuk memastikan jalur layanan','School operator or education office to confirm the programme route'],
+['Pastikan nama program dan jalur tunjangan melalui Info GTK atau Dinas Pendidikan.','Confirm the programme name and allowance route through Info GTK or the education office.'],
+['Konfirmasikan jalur program sebelum mengikuti ketentuan penyaluran tertentu. Status kepegawaian saja belum menentukan jalur tunjangan.','Confirm the programme route before applying its payment rules. Employment status alone does not establish the allowance route.'],
+['Periode tunjangan yang sedang ditanyakan.','The allowance period concerned.'],
+['Tanggal pemeriksaan status terakhir.','The date the status was last checked.'],
+['Pesan atau keterangan status yang tampil; tanpa NIK, NIP, nomor rekening, atau identitas murid.','The displayed status message, excluding identity numbers, account numbers and pupil information.'],
+['Status validasi pada Info GTK.','The validation status shown in Info GTK.'],
+['Status penerbitan SKTP untuk periode yang sama.','The SKTP issuance status for the same period.'],
+['Periksa kembali kesesuaian periode dan status','Check that periods and statuses agree'],
+['Ada status yang perlu diperjelas. Cocokkan periode SKTP, SP2D, dan dana yang diterima sebelum menyimpulkan tahap kendala.','Match the periods of the SKTP, SP2D and received payment before identifying the problem stage.'],
+['Perlu pemeriksaan kesesuaian identitas atau satuan pendidikan','Identity or school records need checking'],
+['Operator sekolah dan Dinas Pendidikan; BKD/BKPSDM bila terkait data kepegawaian','School operator and education office; BKD/BKPSDM for employment records'],
+['Bandingkan sumber data yang disebut pada pesan kendala dengan data yang benar. Catat bagian yang berbeda tanpa menyalin nomor identitas lengkap ke sini.','Compare the source record named in the error with the correct record. Note differences without entering full identity numbers.'],
+['Minta operator atau instansi pemilik data memeriksa jalur pemadanan, termasuk Verval PTK bila sesuai jenis kendala. Rujukan pemadanan kinerja tidak otomatis menjadi ketentuan semua program tunjangan.','Ask the operator or record owner to check the relevant reconciliation route, including Verval PTK where applicable. Performance-record guidance does not automatically govern every allowance programme.'],
+['Perlu pemeriksaan sumber data sertifikasi','Certification source records need checking'],
+['Operator atau Dinas Pendidikan sesuai sumber data sertifikasi','School operator or education office responsible for certification records'],
+['Catat keterangan sertifikasi yang belum sesuai pada Info GTK/SIMTUN dan minta pemeriksaan sumber data oleh pihak berwenang.','Note the certification discrepancy in Info GTK/SIMTUN and ask the authority to check its source record.'],
+['Pastikan identitas dan data sertifikasi merujuk orang serta periode yang sama.','Check that identity and certification records refer to the same person and period.'],
+['Perlu pemeriksaan data sebelum penyaluran','Source records need checking before payment'],
+['Operator sekolah atau Dinas Pendidikan','School operator or education office'],
+['Periksa rincian data yang belum valid pada Info GTK. Cocokkan penugasan, beban mengajar, dan data kepegawaian pada sumbernya.','Review invalid records in Info GTK. Check assignments, teaching workload and employment information against their sources.'],
+['Minta operator memeriksa pembaruan serta sinkronisasi Dapodik. Catat tanggal dan hasil tindak lanjut; jangan mengubah data hanya untuk mengejar status valid.','Ask the operator to check Dapodik updates and synchronisation. Record dates and outcomes, and correct records on their merits.'],
+['Perlu pemeriksaan rekening penyaluran','The payment account needs checking'],
+['Layanan resmi Kemendikdasmen atau operator Dinas Pendidikan sesuai jenis kendala','Official Kemendikdasmen service or education-office operator for this issue'],
+['Dinas Pendidikan untuk konfirmasi penanggung jawab rekening program','Education office to confirm who handles the programme payment accounts'],
+['Pastikan jenis kendala rekening melalui kanal resmi bank atau program. Siapkan dokumen pendukung hanya untuk petugas yang berwenang.','Confirm the account issue through the official bank or programme channel. Supply supporting documents only to authorised staff.'],
+['Untuk jalur Non-ASN yang sesuai, FAQ membedakan rekening dormant/tertutup, nama rekening berbeda, dan penerima baru. Minta arahan layanan resmi sesuai kondisi tersebut.','For the applicable Non-ASN route, the FAQ distinguishes dormant/closed accounts, name mismatches and new recipients. Ask the official service for the relevant procedure.'],
+['Perlu penjelasan rincian nominal penyaluran','Request a breakdown of the payment amount'],
+['Dinas Pendidikan atau layanan resmi program','Education office or official programme service'],
+['Cocokkan periode serta riwayat pembayaran. Mintakan rincian bruto, potongan, dan kemungkinan penyesuaian pembayaran. Perbedaan nominal belum membuktikan kesalahan.','Match the payment period and history. Request gross amounts, deductions and adjustments. A difference alone does not establish an error.'],
+['Dana dilaporkan sudah diterima','Payment is reported as received'],
+['SKTP sudah terbit; periksa tahap pembayaran','SKTP issued; check the payment stage'],
+['Layanan resmi program untuk penelusuran SP2D; bank penyalur bila status transfer perlu diperiksa','Official programme service for SP2D tracing; paying bank for transfer-status enquiries'],
+['Dinas Pendidikan atau pengelola program untuk memastikan tahap pembayaran','Education office or programme administrator to confirm the payment stage'],
+['Status dan tanggal SP2D pada bagian realisasi pembayaran, apabila tersedia.','SP2D status and date in the payment-realisation section, if available.'],
+['Tanggal terbit SP2D.','The SP2D issuance date.'],
+['Periksa realisasi pembayaran pada Info GTK untuk periode yang sama dan pastikan rekening tetap aktif. SKTP terbit belum membuktikan dana telah diterima.','Check payment realisation in Info GTK for the same period and confirm the account is active. An issued SKTP does not establish that funds have arrived.'],
+['FAQ Non-ASN membedakan validasi/penerbitan SKTP dari tahapan KPPN dan bank. Minta penelusuran tahap pembayaran yang belum jelas melalui layanan resmi.','The Non-ASN FAQ distinguishes validation/SKTP issuance from KPPN and bank stages. Ask the official service to trace the unclear payment stage.'],
+['Konfirmasikan mekanisme pembayaran program. Pedoman Non-ASN tidak diterapkan otomatis pada jalur lain.','Confirm this programme’s payment mechanism. Non-ASN guidance is not applied automatically to other routes.'],
+['Simpan ringkasan periode dan hasil pemeriksaan. Jika tidak ada kendala lain, tidak perlu membuat permohonan koreksi baru.','Keep a summary of the period and checks. If no other issue remains, a new correction request is unnecessary.'],
+['Data dilaporkan valid; SKTP belum terbit','Data reported valid; SKTP not yet issued'],
+['Cocokkan status validasi dengan periode yang ditanyakan, lalu mintakan penjelasan status penerbitan SKTP.','Match the validation status to the period concerned, then request clarification of SKTP issuance.'],
+['Sertakan tanggal pemeriksaan serta tindak lanjut sebelumnya. Tidak ada tanggal pencairan yang dapat dipastikan dari status ini saja.','Include the check date and earlier follow-up. This status alone cannot establish a payment date.'],
+['Baca rincian status untuk periode yang sama, lalu mintakan penjelasan operator sekolah atau Dinas Pendidikan.','Read the status for the same period, then ask the school operator or education office for clarification.']
+];
+const dictionary=new Map(pairs);
+export const translateAllowanceText=text=>dictionary.get(text)??text;
+export function englishAllowance(r){return {...r,title:translateAllowanceText(r.title),recipient:translateAllowanceText(r.recipient),missing:r.missing.map(translateAllowanceText),tasks:r.tasks.map(translateAllowanceText)};}
+export const allowanceLabelsEn={
+route:{UNKNOWN:'Unknown',TPG_ASN:'TPG ASN',NON_ASN_TPG:'Applicable Non-ASN / part-time PPPK TPG route',OTHER:'Other programme'},
+employment:{UNKNOWN:'Not selected',PNS:'Civil servant (PNS)',PPPK:'PPPK',PPPK_PART:'Part-time PPPK',NON_ASN:'Non-ASN'},
+issue:{data:'Assignment / workload records',identity:'Identity / school mismatch',certificate:'Certification / SIMTUN',payment:'Payment not received',account:'Bank account issue',amount:'Amount discrepancy',other:'Other / unknown'},
+validation:{UNKNOWN:'Unknown',VALID:'Valid',INVALID:'Not valid'},sktp:{UNKNOWN:'Unknown',ISSUED:'Issued',NOT_ISSUED:'Not issued'},sp2d:{UNKNOWN:'Unknown',ISSUED:'Issued',NOT_ISSUED:'Not issued'},
+account:{UNKNOWN:'Unknown',ACTIVE:'Reported active and matching',DORMANT:'Dormant / inactive / closed',MISMATCH:'Account details do not match'},received:{UNKNOWN:'Not checked',NO:'Not received',YES:'Received'}
+};

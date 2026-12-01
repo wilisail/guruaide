@@ -1,0 +1,30 @@
+{
+  "version":"2026-12-01.1",
+  "scope":"Worksheet readiness only. A missing upstream field blocks this helper’s complete-draft label; this is not an official submission or benefit-eligibility rule.",
+  "rules":[
+    {"id":"teacher","fact":"teacher","kind":"text","forms":["A","B","C","D"],"source":"ANNEX2023"},
+    {"id":"principal","fact":"principal","kind":"text","forms":["A","B","C","D"],"source":"ANNEX2023"},
+    {"id":"period","fact":"period","kind":"text","forms":["A","B","C","D"],"source":"ANNEX2023"},
+    {"id":"class","fact":"className","kind":"text","forms":["A"],"source":"ANNEX2023"},
+    {"id":"subject","fact":"subject","kind":"text","forms":["A"],"source":"ANNEX2023"},
+    {"id":"focus","fact":"focus","kind":"text","forms":["A"],"source":"ANNEX2023"},
+    {"id":"effort","fact":"effort","kind":"text","forms":["A"],"source":"ANNEX2023"},
+    {"id":"observation-date","fact":"observationDate","kind":"text","forms":["A"],"source":"ANNEX2023"},
+    {"id":"observation-time","fact":"observationTime","kind":"text","forms":["A"],"source":"ANNEX2023"},
+    {"id":"materials","fact":"lessonPlan","kind":"text","forms":["A"],"source":"ANNEX2023"},
+    {"id":"observed","fact":"observationDone","kind":"flag","forms":["B"],"source":"PKG2026"},
+    {"id":"observation-notes","fact":"observationNote","kind":"text","forms":["B"],"source":"ANNEX2023"},
+    {"id":"recommendation","fact":"recommendation","kind":"text","forms":["B"],"source":"ANNEX2023"},
+    {"id":"challenge","fact":"challenge","kind":"text","forms":["C"],"source":"ANNEX2023"},
+    {"id":"goal","fact":"followupGoal","kind":"text","forms":["C"],"source":"ANNEX2023"},
+    {"id":"action","fact":"followupAction","kind":"text","forms":["C"],"source":"ANNEX2023"},
+    {"id":"timing","fact":"followupWhen","kind":"text","forms":["C"],"source":"ANNEX2023"},
+    {"id":"support","fact":"support","kind":"text","forms":["C"],"source":"ANNEX2023"},
+    {"id":"completed","fact":"followupDone","kind":"flag","forms":["D"],"source":"PKG2026"},
+    {"id":"activity","fact":"activity","kind":"text","forms":["D"],"source":"PKG2026"},
+    {"id":"insight","fact":"insight","kind":"text","forms":["D"],"source":"PKG2026"},
+    {"id":"progress","fact":"progress","kind":"text","forms":["D"],"source":"ANNEX2023"},
+    {"id":"barrier","fact":"barrier","kind":"text","forms":["D"],"source":"ANNEX2023"},
+    {"id":"improvement","fact":"improvement","kind":"text","forms":["D"],"source":"ANNEX2023"}
+  ]
+}
